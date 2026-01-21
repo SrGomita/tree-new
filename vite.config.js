@@ -8,7 +8,7 @@ import handlebars from 'vite-plugin-handlebars';
 export default defineConfig(
     {
         appType: "mpa",
-        base: "/tree-cutting-web/",
+        base: "https:///SrGomita.github.io.tree-cut-web",
         build: {
             rollupOptions: {
                 input: Object.fromEntries(
